@@ -341,6 +341,7 @@ const state = {
   showPendingAutoplay: false,
   showIdleTimer: null,
   showStarted: false,
+  showScrubbing: false,
 };
 
 const LS_TPL_COLLAPSED = LS_PREFIX + "tpl_collapsed_v1";
@@ -3511,7 +3512,7 @@ function frameLoop(ts) {
   const showActive = PANEL === "show" || !!state.showActive;
   const previewVisible = PANEL === "" || PANEL === "preview" || standaloneShow;
   const followerStale = state.playing && state.playbackRole === "follower" && (Date.now() - (state.lastDriverMsgTs || 0) > 250);
-  if (state.playing && !followerStale) {
+  if (state.playing && !followerStale && !state.showScrubbing) {
     const prev = state.currentTime;
     let next = prev + dt;
     const end = showActive ? showEndTime() : playEndTime();
@@ -6944,19 +6945,30 @@ function updateShowUI() {
   if (!isShowActive()) return;
   const end = showEndTime();
   const t = clamp(state.currentTime, 0, end);
+  // 固定两位小数 + 固定宽度，避免时间文本宽度随尾随零变化导致控制条抖动
   const timeEl = $("#show-time");
-  if (timeEl) timeEl.textContent = `${fmtNum(t, 2)}s / ${fmtNum(end, 2)}s`;
+  if (timeEl) {
+    const txt = `${t.toFixed(2)}s / ${end.toFixed(2)}s`;
+    if (timeEl.textContent !== txt) timeEl.textContent = txt;
+  }
   const prog = $("#show-progress");
-  if (prog && document.activeElement !== prog) prog.value = String(Math.round((t / Math.max(0.001, end)) * 1000));
+  if (prog && !state.showScrubbing) {
+    const val = String(Math.round((t / Math.max(0.001, end)) * 1000));
+    if (prog.value !== val) prog.value = val;
+  }
   const playBtn = $("#show-play");
-  if (playBtn) playBtn.textContent = state.playing ? "‖" : (t >= end - 0.05 ? "↺" : "▶");
+  if (playBtn) {
+    const txt = state.playing ? "‖" : (t >= end - 0.05 ? "↺" : "▶");
+    if (playBtn.textContent !== txt) playBtn.textContent = txt;
+  }
   const loopEl = $("#show-loop");
-  if (loopEl) loopEl.checked = !!state.showLoop;
+  if (loopEl && loopEl.checked !== !!state.showLoop) loopEl.checked = !!state.showLoop;
   const viewEl = $("#show-view");
-  if (viewEl && document.activeElement !== viewEl) viewEl.value = state.showViewMode;
+  if (viewEl && document.activeElement !== viewEl && viewEl.value !== state.showViewMode) viewEl.value = state.showViewMode;
 }
 function startShowPlayback(reset = true) {
   if (!isShowActive()) return;
+  state.showScrubbing = false;
   if (reset) { state.currentTime = 0; state.particles = []; }
   state.lastTs = 0;
   state.playing = true;
@@ -6984,6 +6996,7 @@ function pauseShowPlayback() {
 function restartShowPlayback() {
   state.currentTime = 0;
   state.particles = [];
+  state.showScrubbing = false;
   state.lastTs = 0;
   state.playing = true;
   state.playbackRole = "driver";
@@ -6995,6 +7008,7 @@ function restartShowPlayback() {
   broadcastPlayback(true, true);
 }
 function toggleShowPlay() {
+  if (state.showScrubbing) state.showScrubbing = false;
   if (state.playing) { pauseShowPlayback(); return; }
   if (state.currentTime >= showEndTime() - 0.05) { state.currentTime = 0; state.particles = []; }
   state.lastTs = 0;
@@ -7052,6 +7066,7 @@ function openShowPreview() {
   state.showViewMode = chooseShowView();
   state.showLoop = false;
   state.showPendingAutoplay = false;
+  state.showScrubbing = false;
   const loopEl = $("#show-loop");
   if (loopEl) loopEl.checked = false;
   layer.classList.remove("hidden", "show-idle");
@@ -7081,6 +7096,7 @@ function closeShowPreview() {
   state.showActive = false;
   state.showMode = "";
   state.showPendingAutoplay = false;
+  state.showScrubbing = false;
   document.body.classList.remove("show-overlay-open");
   if (layer) { layer.classList.add("hidden"); layer.classList.remove("show-idle"); }
   syncPlayButton();
@@ -7108,7 +7124,28 @@ function initShowPlayer() {
   const bind = (id, evt, fn) => { const el = $("#" + id); if (el) el.addEventListener(evt, fn); };
   bind("show-play", "click", toggleShowPlay);
   bind("show-restart", "click", restartShowPlayback);
-  bind("show-progress", "input", (e) => { const v = Number(e.target.value) || 0; seekShow((v / 1000) * showEndTime()); });
+  const showProg = $("#show-progress");
+  if (showProg) {
+    const endScrub = () => {
+      if (!state.showScrubbing) return;
+      state.showScrubbing = false;
+      updateShowUI();
+      if (state.playbackRole === "driver" && state.playing) broadcastPlayback(true, false);
+    };
+    showProg.addEventListener("pointerdown", () => {
+      state.showScrubbing = true;
+      state.particles = [];
+      wakeShowControls(false);
+    });
+    showProg.addEventListener("input", (e) => {
+      const v = Number(e.target.value) || 0;
+      seekShow((v / 1000) * showEndTime());
+    });
+    showProg.addEventListener("change", endScrub);
+    window.addEventListener("pointerup", endScrub);
+    window.addEventListener("pointercancel", endScrub);
+    window.addEventListener("blur", endScrub);
+  }
   bind("show-loop", "change", (e) => { state.showLoop = !!e.target.checked; });
   bind("show-view", "change", (e) => { state.showViewMode = e.target.value; try { drawShowFrame(); } catch (err) { /* ignore */ } updateShowUI(); });
   bind("show-popout", "click", popoutShowPage);

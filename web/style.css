@@ -620,7 +620,8 @@ body[data-panel="inspector"] #inspector-body { padding-left: 16px; padding-right
 #show-controls .show-btn { padding: 4px 9px; font-size: 13px; border-radius: 7px; background: var(--bg-3); border: 1px solid var(--line); color: var(--text); cursor: pointer; line-height: 1.25; }
 #show-controls .show-btn:hover { background: #273052; border-color: #3a4670; }
 #show-controls .show-btn.primary { background: linear-gradient(135deg, #ff9f43, #ff7a3d); border-color: #ff9f43; color: #1b1206; font-weight: 600; }
-#show-time { font-family: var(--mono); color: var(--accent-2); min-width: 108px; text-align: center; white-space: nowrap; }
+#show-time { font-family: var(--mono); color: var(--accent-2); flex: 0 0 138px; width: 138px; min-width: 138px; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#show-play { flex: 0 0 34px; width: 34px; padding-left: 0; padding-right: 0; text-align: center; }
 #show-progress { width: min(42vw, 520px); accent-color: var(--accent); cursor: pointer; }
 .show-loop-label { display: inline-flex; align-items: center; gap: 4px; color: var(--text-dim); white-space: nowrap; cursor: pointer; font-size: 11.5px; }
 .show-loop-label input { margin: 0; accent-color: var(--accent); cursor: pointer; }
