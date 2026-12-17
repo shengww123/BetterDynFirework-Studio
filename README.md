@@ -29,7 +29,7 @@ Windows 也可双击 `start.bat`。
 
 ### 桌面版（Windows）
 
-最新构建：**`desktop/dist/BetterDynFireworkStudio-1.0.0.exe`**（单文件、无控制台窗口）。
+最新构建：**`desktop/dist/BetterDynFireworkStudio-1.0.0.exe`**（单文件、无控制台窗口；也可从 [GitHub Releases · v1.0.0](https://github.com/shengww123/BetterDynFirework-Studio/releases/tag/v1.0.0) 下载）。
 
 - 需要系统自带 **Microsoft Edge WebView2 Runtime**（Windows 11 内置；Windows 10 缺失时可从微软官网安装）。
 - 数据目录：`%APPDATA%\BetterDynFireworkStudio\`（`data\templates.json`、`data\library.json`、`webview\`、`server.log`、`output\`）
