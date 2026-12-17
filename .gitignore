@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Runtime data / exports
+output/
+data/library.json
+desktop/build/
+desktop/*.spec
+desktop/dist/
+desktop/__pycache__/
+
+# Test artifacts
+tests/.tmp_*/
+tests/cdp/studio_features_1366.png

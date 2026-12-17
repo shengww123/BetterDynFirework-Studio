@@ -1,0 +1,5 @@
+# Runtime dependency for the desktop shell
+pywebview>=6.2,<7
+
+# Build-time dependency (only needed to build the exe)
+pyinstaller>=6.22

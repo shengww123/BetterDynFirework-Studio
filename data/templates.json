@@ -1,0 +1,68 @@
+[
+  {
+    "id": "custom_mxrj4x8i",
+    "name": "双球扩散",
+    "category": "自定义模板",
+    "icon": "✨",
+    "description": "自定义组合烟花模板",
+    "kind": "composite",
+    "builtin": false,
+    "color": "#FF6B9D",
+    "params": [
+      {
+        "key": "color1",
+        "label": "事件主色 1（传递给步骤）",
+        "type": "color",
+        "default": "#FF3B30",
+        "group": ""
+      },
+      {
+        "key": "color2",
+        "label": "事件主色 2（传递给步骤）",
+        "type": "color",
+        "default": "#FFFFFF",
+        "group": ""
+      }
+    ],
+    "steps": [
+      {
+        "template": "single_layer",
+        "delay": 0,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "use_event_colors": true,
+        "params": {
+          "color1": "#FBFF00",
+          "color2": "#FFFFFF",
+          "speed": 20,
+          "particle_count": 100,
+          "duration": 3,
+          "lifetime": 2,
+          "enable_tail_flicker": true
+        }
+      },
+      {
+        "template": "single_layer",
+        "delay": 0,
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "use_event_colors": false,
+        "params": {
+          "color1": "#FF3B30",
+          "color2": "#FFFFFF",
+          "speed": 10,
+          "particle_count": 60,
+          "duration": 3,
+          "lifetime": 2,
+          "enable_tail_flicker": true
+        }
+      }
+    ]
+  }
+]

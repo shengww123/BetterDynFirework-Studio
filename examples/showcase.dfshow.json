@@ -1,0 +1,1795 @@
+{
+  "name": "BetterDynFirework Showcase",
+  "mc_version": "1.21.11",
+  "namespace": "firework",
+  "seed": 987654,
+  "defaults": {
+    "start": [
+      0,
+      64,
+      0
+    ],
+    "end": [
+      0,
+      112,
+      0
+    ]
+  },
+  "events": [
+    {
+      "id": "show_00_single_layer",
+      "name": "单层球形烟花",
+      "enabled": true,
+      "time": 0.4,
+      "template": "single_layer",
+      "start": [
+        18.0,
+        64,
+        0.0
+      ],
+      "end": [
+        7.2,
+        104,
+        0.0
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF3B30",
+        "color2": "#FFE066",
+        "speed": 20,
+        "particle_count": 80,
+        "duration": 3.0,
+        "lifetime": 1.0,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.5,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_01_double_layer",
+      "name": "双层球形烟花",
+      "enabled": true,
+      "time": 1.2,
+      "template": "double_layer",
+      "start": [
+        17.39,
+        64,
+        4.66
+      ],
+      "end": [
+        6.95,
+        109,
+        1.86
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "inner_color1": "#FFFFFF",
+        "inner_color2": "#FFE066",
+        "outer_color1": "#FF3B30",
+        "outer_color2": "#FFFFFF",
+        "inner_speed": 40,
+        "outer_speed": 60,
+        "inner_particle_count": 40,
+        "outer_particle_count": 80,
+        "duration": 3.0,
+        "lifetime": 1.0,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_02_clustered",
+      "name": "集束爆炸烟花",
+      "enabled": true,
+      "time": 2.0,
+      "template": "clustered",
+      "start": [
+        15.59,
+        64,
+        9.0
+      ],
+      "end": [
+        6.24,
+        114,
+        3.6
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FFD700",
+        "color2": "#FFFFFF",
+        "speed": 20,
+        "direction_count": 12,
+        "track_count": 6,
+        "spread": 0.3,
+        "duration": 1.5,
+        "lifetime": 1.0,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_03_directional",
+      "name": "定向喷射烟花",
+      "enabled": true,
+      "time": 2.8,
+      "template": "directional",
+      "start": [
+        12.73,
+        64,
+        12.73
+      ],
+      "end": [
+        5.09,
+        119,
+        5.09
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#00E5FF",
+        "color2": "#FFFFFF",
+        "speed": 20,
+        "direction_h_angle": 0,
+        "direction_v_angle": 45,
+        "spread_angle": 10,
+        "track_count": 30,
+        "duration": 1.5,
+        "lifetime": 1.0,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_04_expanding",
+      "name": "扩散球面烟花",
+      "enabled": true,
+      "time": 3.6,
+      "template": "expanding",
+      "start": [
+        9.0,
+        64,
+        15.59
+      ],
+      "end": [
+        3.6,
+        124,
+        6.24
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#5F27CD",
+        "color2": "#FFFFFF",
+        "radius": 1.5,
+        "particle_count": 100,
+        "radial_speed": 1.5,
+        "lifetime": 1.0,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_05_nebula",
+      "name": "星云烟花",
+      "enabled": true,
+      "time": 4.4,
+      "template": "nebula",
+      "start": [
+        4.66,
+        64,
+        17.39
+      ],
+      "end": [
+        1.86,
+        104,
+        6.95
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#B266FF",
+        "color2": "#00E5FF",
+        "particle_count": 100,
+        "expansion_speed": 1.5,
+        "lifetime": 2.0,
+        "density_falloff": 0.8
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.5,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_06_rotatingring",
+      "name": "旋转光环",
+      "enabled": true,
+      "time": 5.2,
+      "template": "rotatingring",
+      "start": [
+        0.0,
+        64,
+        18.0
+      ],
+      "end": [
+        0.0,
+        109,
+        7.2
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#00E5FF",
+        "color2": "#FFFFFF",
+        "ring_radius": 5,
+        "tube_radius": 0.5,
+        "rotation_speed": 1.0,
+        "particle_density": 4,
+        "radial_velocity": 0.2,
+        "lifetime": 1.0,
+        "duration_ticks": 60
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_07_doublehelix",
+      "name": "双螺旋烟花",
+      "enabled": true,
+      "time": 6.0,
+      "template": "doublehelix",
+      "start": [
+        -4.66,
+        64,
+        17.39
+      ],
+      "end": [
+        -1.86,
+        114,
+        6.95
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF3B30",
+        "color2": "#FFFFFF",
+        "color3": "#00E5FF",
+        "color4": "#FFFFFF",
+        "helix_radius": 6,
+        "rise_speed": 1.5,
+        "rotation_speed": 0.4,
+        "particle_density": 4,
+        "min_vy": 0.5,
+        "max_vy": 2.0,
+        "lifetime": 1.0,
+        "duration_ticks": 60
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_08_beam",
+      "name": "直线光束",
+      "enabled": true,
+      "time": 6.8,
+      "template": "beam",
+      "start": [
+        -9.0,
+        64,
+        15.59
+      ],
+      "end": [
+        -3.6,
+        119,
+        6.24
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FFFFFF",
+        "color2": "#00E5FF",
+        "minSpeed": 5,
+        "maxSpeed": 10,
+        "horizontalAngle": 0,
+        "verticalAngle": 90,
+        "spreadAngle": 15,
+        "beamCount": 4,
+        "particlesPerBeam": 10,
+        "lifetime": 1.0
+      },
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_09_spray",
+      "name": "持续喷射",
+      "enabled": true,
+      "time": 7.6,
+      "template": "spray",
+      "start": [
+        -12.73,
+        64,
+        12.73
+      ],
+      "end": [
+        -5.09,
+        124,
+        5.09
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FFD700",
+        "color2": "#FF3B30",
+        "minSpeed": 5,
+        "maxSpeed": 10,
+        "horizontalAngle": 0,
+        "verticalAngle": 90,
+        "coneAngle": 15,
+        "sprayDuration": 40,
+        "particlesPerTick": 5,
+        "particleLifetime": 20
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_10_secondary_type1",
+      "name": "二次爆炸·菊+扩散球面",
+      "enabled": true,
+      "time": 8.4,
+      "template": "secondary_type1",
+      "start": [
+        -15.59,
+        64,
+        9.0
+      ],
+      "end": [
+        -6.24,
+        104,
+        3.6
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF3B30",
+        "color2": "#FFE066",
+        "main_speed": 20,
+        "main_particle_count": 80,
+        "main_duration": 3.0,
+        "main_lifetime": 1.0,
+        "main_enable_tail_flicker": true,
+        "secondary_radius": 5,
+        "secondary_particle_count": 20,
+        "secondary_radial_speed": 1.0,
+        "secondary_lifetime": 1.0
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.5,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_11_secondary_type2",
+      "name": "二次爆炸·菊+小单层",
+      "enabled": true,
+      "time": 9.2,
+      "template": "secondary_type2",
+      "start": [
+        -17.39,
+        64,
+        4.66
+      ],
+      "end": [
+        -6.95,
+        109,
+        1.86
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF3B30",
+        "color2": "#FFE066",
+        "main_speed": 20,
+        "main_particle_count": 80,
+        "main_duration": 3.0,
+        "main_lifetime": 1.0,
+        "main_enable_tail_flicker": true,
+        "secondary_color1": "#FFFFFF",
+        "secondary_color2": "#FFD700",
+        "secondary_speed": 15,
+        "secondary_particle_count": 40,
+        "secondary_duration": 1.5,
+        "secondary_lifetime": 1.0
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_12_combo_ec",
+      "name": "球面+集束组合烟花",
+      "enabled": true,
+      "time": 10.0,
+      "template": "combo_ec",
+      "start": [
+        -18.0,
+        64,
+        0.0
+      ],
+      "end": [
+        -7.2,
+        114,
+        0.0
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "clustered_color1": "#FFD700",
+        "clustered_color2": "#FFFFFF",
+        "clusteredSpeed": 20,
+        "direction_count": 12,
+        "track_count": 6,
+        "spread": 0.3,
+        "duration": 1.5,
+        "particle_lifetime": 1.0,
+        "sphere_color1": "#00E5FF",
+        "sphere_color2": "#FFFFFF",
+        "sphere_particle_count": 60,
+        "enable_tail_flicker": true
+      },
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_13_shape_heart",
+      "name": "爱心点阵",
+      "enabled": true,
+      "time": 10.8,
+      "template": "shape_heart",
+      "start": [
+        -17.39,
+        64,
+        -4.66
+      ],
+      "end": [
+        -6.95,
+        119,
+        -1.86
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF4D6D",
+        "color2": "#FFE066",
+        "size": 8,
+        "particle_count": 130,
+        "lifetime": 1.5,
+        "plane": "xy"
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_14_shape_star",
+      "name": "五角星点阵",
+      "enabled": true,
+      "time": 11.6,
+      "template": "shape_star",
+      "start": [
+        -15.59,
+        64,
+        -9.0
+      ],
+      "end": [
+        -6.24,
+        124,
+        -3.6
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF4D6D",
+        "color2": "#FFE066",
+        "size": 8.0,
+        "particle_count": 120,
+        "lifetime": 1.5,
+        "plane": "xy"
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_15_shape_ring",
+      "name": "圆形点阵",
+      "enabled": true,
+      "time": 12.4,
+      "template": "shape_ring",
+      "start": [
+        -12.73,
+        64,
+        -12.73
+      ],
+      "end": [
+        -5.09,
+        104,
+        -5.09
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF4D6D",
+        "color2": "#FFE066",
+        "size": 7.0,
+        "particle_count": 90,
+        "lifetime": 1.5,
+        "plane": "xz"
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.5,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_16_shape_sphere",
+      "name": "球壳点阵",
+      "enabled": true,
+      "time": 13.2,
+      "template": "shape_sphere",
+      "start": [
+        -9.0,
+        64,
+        -15.59
+      ],
+      "end": [
+        -3.6,
+        109,
+        -6.24
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF4D6D",
+        "color2": "#FFE066",
+        "size": 8.0,
+        "particle_count": 140,
+        "lifetime": 1.5,
+        "plane": "xy"
+      },
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_17_comp_willow",
+      "name": "金色垂柳",
+      "enabled": true,
+      "time": 14.0,
+      "template": "comp_willow",
+      "start": [
+        -4.66,
+        64,
+        -17.39
+      ],
+      "end": [
+        -1.86,
+        114,
+        -6.95
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_18_comp_galaxy",
+      "name": "星系旋涡",
+      "enabled": true,
+      "time": 14.8,
+      "template": "comp_galaxy",
+      "start": [
+        -0.0,
+        64,
+        -18.0
+      ],
+      "end": [
+        -0.0,
+        119,
+        -7.2
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_19_comp_peony_ring",
+      "name": "牡丹伴光环",
+      "enabled": true,
+      "time": 15.6,
+      "template": "comp_peony_ring",
+      "start": [
+        4.66,
+        64,
+        -17.39
+      ],
+      "end": [
+        1.86,
+        124,
+        -6.95
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_20_comp_finale",
+      "name": "终章礼花",
+      "enabled": true,
+      "time": 16.4,
+      "template": "comp_finale",
+      "start": [
+        9.0,
+        64,
+        -15.59
+      ],
+      "end": [
+        3.6,
+        104,
+        -6.24
+      ],
+      "flight_mode": "launch",
+      "flight": {
+        "duration": 1.6,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.1,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          1.0,
+          0.5,
+          1.0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.5,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_21_comp_heart_star",
+      "name": "爱心与星",
+      "enabled": true,
+      "time": 17.2,
+      "template": "comp_heart_star",
+      "start": [
+        12.73,
+        64,
+        -12.73
+      ],
+      "end": [
+        5.09,
+        109,
+        -5.09
+      ],
+      "flight_mode": "spiral",
+      "flight": {
+        "duration": 1.85,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.04,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "region",
+        "end_offset": [
+          0,
+          0,
+          0
+        ],
+        "end_region": [
+          3.0,
+          2.0,
+          3.0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_22_comp_cascade",
+      "name": "双层瀑布",
+      "enabled": true,
+      "time": 18.0,
+      "template": "comp_cascade",
+      "start": [
+        15.59,
+        64,
+        -9.0
+      ],
+      "end": [
+        6.24,
+        114,
+        -3.6
+      ],
+      "flight_mode": "launchspark",
+      "flight": {
+        "duration": 2.1,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {},
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.05,
+        "flight_jitter": 0.08,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": true
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    },
+    {
+      "id": "show_23_custom_showcase_demo",
+      "name": "展示·双色花环",
+      "enabled": true,
+      "time": 18.8,
+      "template": "custom_showcase_demo",
+      "start": [
+        17.39,
+        64,
+        -4.66
+      ],
+      "end": [
+        6.95,
+        119,
+        -1.86
+      ],
+      "flight_mode": "none",
+      "flight": {
+        "duration": 2.35,
+        "k": 1.2,
+        "m0": 2.0,
+        "lifetime": 1.0,
+        "rho": 3.0,
+        "particle_count": 30,
+        "spiral_radius": 3.5,
+        "spiral_speed": 8.0,
+        "shrink_exponent": 1.0,
+        "color1": "#FFFFFF",
+        "color2": "#FFD166",
+        "add_shell": true,
+        "shell_color": "#FFD166",
+        "shell_size": 0.6
+      },
+      "burst_params": {
+        "color1": "#FF3B30",
+        "color2": "#FFFFFF"
+      },
+      "burst_delay": 0.0,
+      "random": {
+        "time_jitter": 0.0,
+        "flight_jitter": 0.0,
+        "burst_jitter": 0.0,
+        "start_jitter": [
+          0,
+          0,
+          0
+        ],
+        "end_mode": "offset",
+        "end_offset": [
+          1.5,
+          1.5,
+          1.5
+        ],
+        "end_region": [
+          0,
+          0,
+          0
+        ],
+        "height_jitter": 0.0,
+        "unique_endpoint": false
+      },
+      "sounds": {
+        "launch": true,
+        "burst": true,
+        "radius": 220.0
+      }
+    }
+  ],
+  "custom_templates": [
+    {
+      "id": "custom_showcase_demo",
+      "name": "展示·双色花环",
+      "category": "自定义模板",
+      "icon": "🌈",
+      "description": "两步骤使用事件颜色：单层 + 扩散球面组合",
+      "kind": "composite",
+      "builtin": false,
+      "color": "#FF6B9D",
+      "params": [
+        {
+          "key": "color1",
+          "label": "事件主色 1（传递给步骤）",
+          "type": "color",
+          "default": "#FF3B30",
+          "group": ""
+        },
+        {
+          "key": "color2",
+          "label": "事件主色 2（传递给步骤）",
+          "type": "color",
+          "default": "#FFFFFF",
+          "group": ""
+        }
+      ],
+      "steps": [
+        {
+          "template": "single_layer",
+          "delay": 0.0,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "use_event_colors": true,
+          "params": {
+            "color1": "#FF3B30",
+            "color2": "#FFFFFF",
+            "speed": 24.0,
+            "particle_count": 100,
+            "duration": 3.0,
+            "lifetime": 1.0,
+            "enable_tail_flicker": true
+          }
+        },
+        {
+          "template": "expanding",
+          "delay": 0.35,
+          "offset": [
+            0.0,
+            2.0,
+            0.0
+          ],
+          "use_event_colors": true,
+          "params": {
+            "color1": "#5F27CD",
+            "color2": "#FFFFFF",
+            "radius": 1.5,
+            "particle_count": 80,
+            "radial_speed": 1.5,
+            "lifetime": 1.4,
+            "enable_tail_flicker": true
+          }
+        }
+      ]
+    }
+  ]
+}
