@@ -233,4 +233,4 @@ node tests/cdp/library.mjs
 ## 许可证与致谢
 
 - 本项目以 **GPL-3.0** 发布，详见 [LICENSE](LICENSE)。
-- 烟花模板与数据包生成思路参考/源自开源项目 **DynFirework**（作者 TianKong_y 与贡献者）及 **DynFirework Mod**；服务端插件与客户端伴侣现统一命名为 **[BetterDynFirework](https://github.com/shengww123/BetterDynFirework)**。
+- 烟花模板与数据包生成思路参考/源自开源项目 **DynFirework**（作者 TianKong_y ）及 **DynFirework Mod**。
