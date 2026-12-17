@@ -5,9 +5,7 @@
 - **零第三方依赖（网页版）**：纯 Python 标准库（3.10+，已测试 3.14）本地 HTTP 服务 + 原生 HTML/CSS/JS 单页应用，无需 Node.js、不联网（仅监听 `127.0.0.1`）。
 - **桌面版**：基于 pywebview + PyInstaller 的原生窗口封装，复用同一套后端与前端。
 - **所见即所得**：主预览、纯净演出预览与导出数据包共用同一套随机解析器（`/api/resolve`）。
-- **纯烟花数据包**：不生成 `title` / `tellraw` / `actionbar` 报幕命令；可导出纯烟花命令 + `/schedule` 调度链。
 
-> 本项目由原 DynFirework Studio 更名并整理而来，内部标识、标题/API 版本标识、桌面数据目录与 localStorage 键名已统一为 **BetterDynFirework Studio**（旧 localStorage 与旧桌面数据会自动迁移）。配套插件与客户端 Mod 已更名为 **BetterDynFirework**（原 DynFireworkPaper / dynfirework-client）。
 
 ---
 
